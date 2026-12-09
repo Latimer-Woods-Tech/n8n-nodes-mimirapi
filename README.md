@@ -55,6 +55,10 @@ The free operations (Catalog, Health) never require payment and work with the si
 
 Requires n8n with `n8nNodesApiVersion: 1`. Declarative node; no extra runtime dependencies.
 
+## One-off tools
+
+Prefer one-off tools over a subscription? MimirAPI also sells self-serve tools you pay for once, like a headless-browser review of a web page or a signed song split certificate. See the list and prices at https://mimirapi.com/tools.
+
 ## Resources
 
 - MimirAPI docs (agent-readable): <https://mimirapi.com/llms.txt>
